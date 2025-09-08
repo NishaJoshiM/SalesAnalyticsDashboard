@@ -1,18 +1,22 @@
-## Getting Started
+# Sales Analytics Dashboard (Java)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Overview
+This is a Java-based Sales Analytics Dashboard that reads and analyzes sales data from CSV files and provides actionable insights. The dashboard calculates total and average revenue, identifies top-performing products and states, summarizes monthly trends, and displays professional tables showing revenue contributions and percentages.
 
-## Folder Structure
+## Features
+- Load sales data from CSV files
+- Calculate total revenue
+- Display revenue by product and by state with percentages
+- Identify top N products and top N states
+- Compute average revenue per product
+- Summarize monthly revenue trends
+- Highlight best-selling product and highest revenue state
 
-The workspace contains two folders by default, where:
+## Tech Stack
+- Java (core)
+- CSV file handling
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/NishaJoshiM/SalesAnalyticsDashboard.git
